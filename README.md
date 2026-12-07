@@ -3,4 +3,4 @@
 
 订阅地址：
 
-https://raw.githubusercontent.com/yiyu12138/icon/main/icons.json
+https://raw.githubusercontent.com/avhlune/icon/main/icons.json

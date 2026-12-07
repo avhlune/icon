@@ -22,7 +22,7 @@ from urllib.parse import quote
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMAGES = os.path.join(HERE, "images")
 OUT = os.path.join(HERE, "icons.json")
-RAW_BASE = "https://raw.githubusercontent.com/yiyu12138/icon/main/images"
+RAW_BASE = "https://raw.githubusercontent.com/avhlune/icon/main/images"
 EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
 
 
