@@ -1,6 +1,6 @@
 {
   "name": "自用图标集",
-  "description": "自用图标集：49 张图 / 50 个名称",
+  "description": "自用图标集：53 张图 / 54 个名称",
   "icons": [
     {
       "name": "AI",
@@ -35,12 +35,24 @@
       "url": "https://raw.githubusercontent.com/avhlune/icon/main/images/CM.png?v=ca686115"
     },
     {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/avhlune/icon/main/images/ChatGPT.png?v=868b13f6"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/avhlune/icon/main/images/Claude.png?v=3017a635"
+    },
+    {
       "name": "Cloudflare",
       "url": "https://raw.githubusercontent.com/avhlune/icon/main/images/Cloudflare.png?v=e5dff579"
     },
     {
       "name": "DNSHE",
       "url": "https://raw.githubusercontent.com/avhlune/icon/main/images/DNSHE.png?v=592da29f"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://raw.githubusercontent.com/avhlune/icon/main/images/DeepSeek.png?v=eb7db261"
     },
     {
       "name": "Derouter",
@@ -61,6 +73,10 @@
     {
       "name": "Fragment",
       "url": "https://raw.githubusercontent.com/avhlune/icon/main/images/Fragment.png?v=d0160c2d"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/avhlune/icon/main/images/Gemini.png?v=7b22bc41"
     },
     {
       "name": "Google",
